@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OPC飞轮控制台 · AI澄导操盘台</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🜍</span>
+      <div>
+        <h1>OPC飞轮控制台</h1>
+        <p class="sub">一人公司CEO操盘台 · 内部代号 AI澄导操盘台</p>
+      </div>
+    </div>
+    <div class="status">
+      <span class="dot live"></span><span id="engine-status">AI澄导引擎 · 运行中</span>
+      <span class="clock" id="clock">--:--:--</span>
+      <span class="badge">v1.1 · 模块⑥实时</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- ① 龙虾状态 -->
+    <section class="card" id="card-lobster">
+      <div class="card-head"><h2>① 龙虾状态</h2><span class="tag">OpenClaw 多Agent</span></div>
+      <ul class="agent-list" id="agent-list"></ul>
+    </section>
+
+    <!-- ② 飞轮仪表 -->
+    <section class="card" id="card-flywheel">
+      <div class="card-head"><h2>② 飞轮仪表</h2><span class="tag">A加微→B成交→C动销</span></div>
+      <div class="funnel" id="funnel"></div>
+    </section>
+
+    <!-- ③ 战略议程 -->
+    <section class="card" id="card-agenda">
+      <div class="card-head"><h2>③ 战略议程</h2><span class="tag">AI澄导主动推</span></div>
+      <ul class="agenda" id="agenda-list"></ul>
+      <div class="pending">
+        <h3>待你拍板</h3>
+        <ul id="pending-list"></ul>
+      </div>
+    </section>
+
+    <!-- ④ 内容工厂 -->
+    <section class="card" id="card-content">
+      <div class="card-head"><h2>④ 内容工厂</h2><span class="tag">AI容 3号位总控</span></div>
+      <div class="content-stats" id="content-stats"></div>
+    </section>
+
+    <!-- ⑤ 知识中枢 -->
+    <section class="card" id="card-kb">
+      <div class="card-head"><h2>⑤ 知识中枢</h2><span class="tag">11层战略资产库</span></div>
+      <input type="text" id="kb-search" placeholder="检索资产库（demo）…" />
+      <ul class="kb-list" id="kb-list"></ul>
+    </section>
+
+    <!-- ⑥ 自动化引擎（真实运行记录） -->
+    <section class="card" id="card-auto">
+      <div class="card-head"><h2>⑥ 自动化引擎</h2><span class="tag" style="background:var(--green);color:#04210f">● 真实数据</span></div>
+      <div class="auto-summary" id="auto-summary"></div>
+      <ul class="run-list" id="run-list"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>OPC驱动 未来无限 · 左手AI 右手平台 让创业更简单</span>
+    <span class="muted">W1脚手架 · 数据为演示态 · 接入规范见 api-contract.md</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+[
+  {
+    "ts": "2026-07-24 22:42",
+    "task": "短视频脚本自动扩写",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 131.4,
+    "file": "auto-output\\script-2026-07-24-2242.md",
+    "err": ""
+  },
+  {
+    "ts": "2026-07-24 22:40",
+    "task": "每日OPC内容自动生产",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 89,
+    "file": "auto-output\\2026-07-24-2240.md",
+    "err": ""
+  },
+  {
+    "ts": "2026-07-24 22:37",
+    "task": "短视频脚本自动扩写",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 195.8,
+    "file": "auto-output\\script-2026-07-24-2237.md",
+    "err": ""
+  },
+  {
+    "ts": "2026-07-24 22:31",
+    "task": "每日OPC内容自动生产",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 101.1,
+    "file": "auto-output\\2026-07-24-2231.md",
+    "err": ""
+  },
+  {
+    "ts": "2026-07-24 22:15",
+    "task": "每日OPC内容自动生产",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 129.3,
+    "file": "auto-output\\2026-07-24-2215.md",
+    "err": ""
+  },
+  {
+    "ts": "2026-07-24 22:01",
+    "task": "每日OPC内容自动生产",
+    "engine": "qwen3:4b",
+    "status": "ok",
+    "secs": 56.5,
+    "file": "auto-output\\2026-07-24-2201.md",
+    "err": ""
+  }
+]

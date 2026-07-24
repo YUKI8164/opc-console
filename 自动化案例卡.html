@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OPC自动化跑通案例卡 · AI澄导操盘台</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:#0b0e14; color:#e8edf5; padding:28px; }
+  .card { max-width:880px; margin:0 auto; background:linear-gradient(160deg,#121826,#0d1320); border:1px solid #25324a; border-radius:18px; padding:30px 34px; box-shadow:0 20px 60px rgba(0,0,0,.45); }
+  .head { display:flex; align-items:center; gap:14px; border-bottom:1px solid #25324a; padding-bottom:18px; margin-bottom:22px; }
+  .logo { font-size:34px; }
+  h1 { font-size:23px; font-weight:800; letter-spacing:.5px; }
+  .sub { color:#7d8aa3; font-size:13px; margin-top:4px; }
+  .proof { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-bottom:26px; }
+  .box { background:#161e2e; border:1px solid #2a3852; border-radius:12px; padding:16px 8px; text-align:center; }
+  .box .n { font-size:26px; font-weight:800; color:#3ddc97; }
+  .box .t { font-size:12px; color:#8b97ad; margin-top:6px; }
+  .loops { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:24px; }
+  .loop { background:#141c2c; border:1px solid #2a3852; border-radius:12px; padding:16px 18px; }
+  .loop .tag { display:inline-block; font-size:11px; background:#1f3a2c; color:#3ddc97; padding:2px 9px; border-radius:20px; margin-bottom:10px; }
+  .loop h3 { font-size:15px; margin-bottom:8px; }
+  .loop p { font-size:12.5px; color:#9aa6bd; line-height:1.7; }
+  .loop code { color:#7fd1ff; background:#0f1726; padding:1px 5px; border-radius:5px; font-size:11.5px; }
+  h2 { font-size:15px; margin:6px 0 12px; color:#cdd6e6; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th { text-align:left; color:#7d8aa3; font-weight:600; padding:8px 10px; border-bottom:1px solid #2a3852; }
+  td { padding:8px 10px; border-bottom:1px solid #1c2638; color:#c3cde0; }
+  .ok { color:#3ddc97; font-weight:700; }
+  .foot { margin-top:22px; padding-top:16px; border-top:1px solid #25324a; text-align:center; color:#8b97ad; font-size:13px; }
+  .foot b { color:#e8edf5; }
+  .snap { text-align:center; color:#5e6b82; font-size:11px; margin-top:10px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <span class="logo">🜍</span>
+    <div>
+      <h1>OPC自动化跑通案例卡</h1>
+      <div class="sub">AI澄导操盘台 v1.1 · 一人公司CEO自动化样板 · 左手AI 右手平台</div>
+    </div>
+  </div>
+
+  <div class="proof">
+    <div class="box"><div class="n">2</div><div class="t">自主闭环</div></div>
+    <div class="box"><div class="n">6</div><div class="t">成功运行</div></div>
+    <div class="box"><div class="n">0元</div><div class="t">引擎成本</div></div>
+    <div class="box"><div class="n">0</div><div class="t">WB槽占用</div></div>
+    <div class="box"><div class="n">08:00</div><div class="t">每日自动</div></div>
+  </div>
+
+  <div class="loops">
+    <div class="loop">
+      <span class="tag">Loop #1 已跑通</span>
+      <h3>每日内容自动生产</h3>
+      <p>本地AI <code>qwen3:4b</code> 每日自动产出短视频选题/口播脚本/配图建议，零外部依赖、零成本。</p>
+    </div>
+    <div class="loop">
+      <span class="tag">Loop #2 已跑通</span>
+      <h3>短视频脚本自动扩写</h3>
+      <p>读取当日选题，自动扩写成<b>爆款标题+黄金3秒+完整口播稿+分镜表</b>，直供剪辑流水线。</p>
+    </div>
+  </div>
+
+  <h2>真实运行记录（自动生成 · 非演示）</h2>
+  <table>
+    <thead><tr><th>时间</th><th>任务</th><th>引擎</th><th>耗时</th><th>状态</th></tr></thead>
+    <tbody>
+      <tr><td>2026-07-24 22:42</td><td>短视频脚本自动扩写</td><td>qwen3:4b</td><td>131.4s</td><td class="ok">ok</td></tr>
+      <tr><td>2026-07-24 22:40</td><td>每日OPC内容自动生产</td><td>qwen3:4b</td><td>89s</td><td class="ok">ok</td></tr>
+      <tr><td>2026-07-24 22:37</td><td>短视频脚本自动扩写</td><td>qwen3:4b</td><td>195.8s</td><td class="ok">ok</td></tr>
+      <tr><td>2026-07-24 22:31</td><td>每日OPC内容自动生产</td><td>qwen3:4b</td><td>101.1s</td><td class="ok">ok</td></tr>
+      <tr><td>2026-07-24 22:15</td><td>每日OPC内容自动生产</td><td>qwen3:4b</td><td>129.3s</td><td class="ok">ok</td></tr>
+      <tr><td>2026-07-24 22:01</td><td>每日OPC内容自动生产</td><td>qwen3:4b</td><td>56.5s</td><td class="ok">ok</td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot">
+    架构：<b>本地Ollama自愈</b> + <b>Windows任务计划程序</b> 每日无人值守 · 不依赖外网/不占WorkBuddy额度<br/>
+    认知跃迁：第一案例先<b>完全自主可控</b>，再接外部依赖 —— 自动化真在跑，才有底气赋能别人。
+  </div>
+  <div class="snap">数据快照：2026-07-24 22:42 · 实时看板见 OPC飞轮控制台模块⑥</div>
+</div>
+</body>
+</html>
